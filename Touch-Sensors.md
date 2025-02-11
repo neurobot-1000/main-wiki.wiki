@@ -23,3 +23,8 @@ This can also be improved with transistors at the intersections, but mhz speed t
 
 practically, this requires a pick and place machine and a wire embedding machine
 
+## Nylon Touch/Vibration sensors
+
+Wound nylon can be used as an artificial muscle, but it may be better as a sensor given it responds to changes in length once wound. multiple electrodes could be placed along the length, and it would either require an ammeter per section, or a multiplexer to select the different sections and measure one by one:
+
+https://youtu.be/_zeR2s6Y8vQ?t=617
