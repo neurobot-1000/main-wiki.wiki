@@ -1,0 +1,39 @@
+Currently, servos for robots are as expensive as they are weak and loud. There are many viable alternatives.
+
+## Series Elastic Actuators
+
+Series Elastic Actuators using BLDC motors should have the most power per weight due to containing the motor in the muscle as well as the high power to weight ratios of BLDC motors. However, the linear actuators that make up a large part of them are largely metal tubes, and cannot safely be bent, so they're best used for long straight muscles. Gearboxes may share some of their torque ratio with the thread pitch of the linear actuator screw. The elasticity allows them to have much more animal-like movement as well as working as shock absorption and lengthening lifespan.
+
+This makes them useful for larger muscles like the quadriceps or calf muscles
+
+### freecad.actuators
+
+Currently Simleek is working on a FreeCAD plugin here that automatically calculates the math required to create a valid series elastic actuator with the chosen materials, total force output, force over time, size, etc.: https://github.com/SimLeek/freecad.actuators
+
+Tasks for this can be found here: https://trello.com/b/5YM2i79k/neurobot-1000-tasks
+
+## Elastic Pulleys
+
+This puts the spring somewhere between the motor and the 'bone' connection point. This can be a torsion spring between the motor and the cable spool, or between the cable and the 'bone' connection point.
+
+High ratio gearboxes such as harmonic drives, cycloidal drives, and split ring planetary gearboxes may be required here, though using more poles in the motor can increase the motor torque and thus reduce the gearbox requirements. The elastic element here also works as a shock absorber or and increases longevity and smooth animal-like motion.
+
+These are good for large flat muscles like the pectoralis major
+
+Freecad.actuators should also handle guiding the creation of elastic pulleys.
+
+## Hydraulic or Pneumatic actuators
+
+Hydraulic actuators require one main motor pump and are dependent on that one pump for output force, while solenoids are required to control it. Currently, solenoids and solenoid valve systems for either hydraulic or pneumatic systems are expensive, but wire winding solenoids and 3d printing valve systems would make it no longer prohibitively expensive, though it would be labor intensive until enough research was done to automate creation.
+
+Depending on the material used for the fluid or air sacs, the muscles can have a different spring constants just like series elastic actuators or elastic pulleys
+
+Since both of these systems require pumps, the overall muscle system may be less powerful for weight or volume than other systems, even though one muscle may be much stronger if only it is activated while all others are off. Hydraulic systems may be designed to be near constant volume or shrinking volume, though pneumatic systems usually require increasing volume. The hydraulic or pneumatic sacs may be 3d printed. These tend to be as loud as the pump is.
+
+These are best in areas where many muscles with decent force output are required, such as the hands and forearms.
+
+## Solenoids / Electromagnets
+
+Solenoids or electromagnets lose strength over distance, so are either weak or have small actuation distance. They're relatively simple and cheap to assemble using a wire winder, though some online solenoids or electromagnets can be expensive compared to DC or even some BLDC motors. They can be silent, and can be placed in flexible containers for constant volume, flexible actuation, or along curved muscles.
+
+Due to their cheapness and simplicity in assembly, silence, and support of curved muscles, these are best where many small muscles are required, such as the face.
