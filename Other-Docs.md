@@ -1,3 +1,5 @@
+## Trello:
+https://trello.com/b/5YM2i79k/neurobot-1000-tasks
 
 ## Progress Log:
 https://docs.google.com/document/d/1tviNW9GpNmZhO2pqJLebRfayhfRYGw4r1T3Ncf5c9SY/edit?tab=t.0
