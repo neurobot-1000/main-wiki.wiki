@@ -11,7 +11,7 @@ https://drive.google.com/drive/folders/1Au5g3SLIfi7Hd1thS2vI8csxB3VvxQ5b
 
 Many brushless DC motors are made for drones or turing propellers underwater. Drones typically need very high RPMs, while underwater motors need lower RPM speeds so the tip of the propeller doesn't cavitate the water, which leads to inefficiency and destroys the propeller. Water pumps on the other hand don't necessarily immediately come into contact with still water, so may benefit from higher RPM values, but if it is a pump designed to be inside the center of a flexible hydraulic actuator to provide maximum flexibility, then it may be best to keep the axle fixed and run electrodes along it, while the out-runner cylinder is combined with the the pump blades.
 
-Also, BLDC motors in contact with water typically require bearings designed to not rust.
+Also, BLDC motors in contact with water typically require bearings designed to not rust, and ensuring all electronics are fully insulated is much more important as well.
 
 ### 3D printed BLDC motors
 
