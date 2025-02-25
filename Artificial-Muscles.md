@@ -39,9 +39,9 @@ Now, we have two constraints:
 
 For 1, we can calculate the circumference of the inner circles and compare that from the distance d.\
 For the not closing off requirement:\
-$$ d - \frac{\pi r}{2} > 0$$\
+$$d - \frac{\pi r}{2} > 0$$\
 And for the smallest radius being equal to the pump inlet:\
-$$ d - \frac{\pi r}{2} > r_{pin}$$\
+$$d - \frac{\pi r}{2} > r_{pin}$$\
 Where $`r_{pin}`$ is the radius of the pump inlett.
 
 
