@@ -44,7 +44,13 @@ And for the smallest radius being equal to the pump inlet:\
 $$d - \frac{\pi R_I}{2} > r_{pin}$$\
 Where $`r_{pin}`$ is the radius of the pump inlet.
 
+Next, for the volume vs extension or compression, we can set our compression ratio $`Q=\frac{L_1}{L-0}`$ where $`L_1`$ is the new length and $`L_0`$ is the original length. For simplicity, we'll assume all inner and outer circular sections are deformed into ovals by the same amount, and that only the oval transformation occurs, and no change in surface area occurs. Since we're focusing on compression, we'll multiply the oval minor axis b by Q and keep the perimeter of the oval half-equal to the perimeter of the half-circle.
 
+We'll use Ramanujan's approximation of oval perimeter and set that equal to the half-circle perimeter.
+
+$$\pi R = \frac{\pi (a+b)}{2} \left( 1 + \frac{3h}{10 + \sqrt{4-3h}}$$
+
+where $`h=\frac{(a-b)^2}{(a+b)^2}`$ and $`b=Q * R`$
 
 ## Series Elastic Actuators
 
