@@ -23,7 +23,7 @@ The volume of the bellows and outer actuators must be designed so that removing 
 There are multiple ways to create a bellows, and one design is half circles with half the zeniths facing outwards and half inwards. The equation for those is built up of all the outward and inwards arcs, which are then revolved around the axis in cylindrical coordinates.
 
 Outward arc:\
-$$(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_1^2$$\
+$$(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_O^2$$\
 Taking only the outwards part, this becomes:\
 $$r(z)= d + \sqrt{R_O^2 - \bigl(z-z_{c1}\bigr)^2}$$\
 Where $`r(z)`$ is the radius along the z axis, $`d`$ is the distance of the circle centers or half circle bases from the cylinder center, $`R_O`$ is the radius of outer facing half-circles, and $`z_{c1}`$ is the starting z point of the circle.\
