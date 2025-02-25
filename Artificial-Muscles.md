@@ -1,5 +1,30 @@
 Currently, servos for robots are as expensive as they are weak and loud. There are many viable alternatives.
 
+# Top Actuators
+
+## Pump-In-Muscle Hydraulics
+
+![pump-in-muscle hydraulics](https://i.imgur.com/psZfceV.png)
+
+This actuator consists of:
+* A central bellows actuator
+* An outer [GRACE](https://www.science.org/doi/10.1126/scirobotics.abn4155) or McKibben actuator enclosing both the pump and bellows actuator
+* A impeller pump using an out-runner BLDC motor
+  * out-runner BLDC motors have the most torque-density out of axial flux, out-runner and in-runner BLDC motors [[link](https://www.anttilehikoinen.fi/technology/electrical-engineering/axial-versus-radial-flux-first-principles/)]
+
+### Design and Optimization
+
+#### Volume
+
+The volume of the bellows and outer actuators must be designed so that removing water from the bellows actuator and adding it to the outer actuator causes both to contract by approximately the same amount length-wise
+
+##### The Inner Bellows 
+
+There are multiple ways to create a bellows, and one design is half circles with half the zeniths facing outwards and half inwards. The equation for those is built up of all the outward and inwards arcs, which are then revolved around the axis in cylindrical coordinates.
+
+Outward arc:
+$$ (r−d)2+(z−zc1)2=R12(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_1^2 $$
+
 ## Series Elastic Actuators
 
 Series Elastic Actuators using BLDC motors should have the most power per weight due to containing the motor in the muscle as well as the high power to weight ratios of BLDC motors. However, the linear actuators that make up a large part of them are largely metal tubes, and cannot safely be bent, so they're best used for long straight muscles. Gearboxes may share some of their torque ratio with the thread pitch of the linear actuator screw. The elasticity allows them to have much more animal-like movement as well as working as shock absorption and lengthening lifespan.
