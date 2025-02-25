@@ -23,7 +23,7 @@ The volume of the bellows and outer actuators must be designed so that removing 
 There are multiple ways to create a bellows, and one design is half circles with half the zeniths facing outwards and half inwards. The equation for those is built up of all the outward and inwards arcs, which are then revolved around the axis in cylindrical coordinates.
 
 Outward arc:\
-$$(r−d)2+(z−zc1)2=R12(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_1^2$$
+$$(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_1^2$$
 
 ## Series Elastic Actuators
 
