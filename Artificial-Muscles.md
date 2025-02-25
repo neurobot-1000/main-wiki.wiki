@@ -54,7 +54,7 @@ where $`h=\frac{(a-b)^2}{(a+b)^2}`$ and $`b=Q * R`$
 
 Solving this for a is... hard, so here's wolfram's solutions: https://www.wolframalpha.com/input?i=solve+for+a%3A+%CF%80*R%3D%28%28%CF%80*%28a%2BQ*R%29%29%2F2%29%281%2B%283*%28%28a-Q*R%29%5E2%2F%28a%2BQ*R%29%5E2%29%29%2F%2810%2Bsqrt%284%E2%88%923*%28%28a-Q*R%29%5E2%2F%28a%2BQ*R%29%5E2%29%29%29%29++
 
-I've pasted the solutions below in plain-text and then wolfram language plain text. These will need to be placed into functions and have the wrong/negative solutions removed, and then we can assume that is a and then get the volume.
+I've pasted the solutions below in plain-text and then wolfram language plain text, in case wolfram limits computation time more in the future. These will need to be placed into functions and have the wrong/negative solutions removed, and then we can assume that is a and then get the volume.
 
 <details>
 
