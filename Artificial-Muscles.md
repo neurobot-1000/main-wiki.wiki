@@ -24,8 +24,13 @@ There are multiple ways to create a bellows, and one design is half circles with
 
 Outward arc:\
 $$(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_1^2$$\
-This becomes:\
+Taking only the outwards part, this becomes:\
 $$r(z)= d + \sqrt{R_1^2 - \bigl(z-z_{c1}\bigr)^2}$$\
+Where $`r(z)`$ is the radius along the z axis, $`d`$ is the distance of the circle centers or half circle bases from the cylinder center, $`R_1`$ is the radius of outer facing half-circles, and $`z_{c1}`$ is the starting z point of the circle.
+The Inward arc is similar, but takes only the inward facing portion:\
+$$r(z)= d - \sqrt{R_2^2 - \bigl(z-z_{c2}\bigr)^2}$$\
+Where $`R_2`$ is the radius of inward facing half-circles, and $`z_{c2}`$ is the starting z point of the circle.
+
 
 ## Series Elastic Actuators
 
