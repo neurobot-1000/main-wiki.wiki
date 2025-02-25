@@ -48,7 +48,7 @@ Next, for the volume vs extension or compression, we can set our compression rat
 
 We'll use Ramanujan's approximation of oval perimeter and set that equal to the half-circle perimeter.
 
-$$\pi R = \frac{\pi (a+b)}{2} \left( 1 + \frac{3h}{10 + \sqrt{4-3h}}$$
+$$\pi R = \frac{\pi (a+b)}{2} \left( 1 + \frac{3h}{10 + \sqrt{4-3h}} \right) $$
 
 where $`h=\frac{(a-b)^2}{(a+b)^2}`$ and $`b=Q * R`$
 
