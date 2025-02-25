@@ -25,11 +25,11 @@ There are multiple ways to create a bellows, and one design is half circles with
 Outward arc:\
 $$(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_1^2$$\
 Taking only the outwards part, this becomes:\
-$$r(z)= d + \sqrt{R_1^2 - \bigl(z-z_{c1}\bigr)^2}$$\
-Where $`r(z)`$ is the radius along the z axis, $`d`$ is the distance of the circle centers or half circle bases from the cylinder center, $`R_1`$ is the radius of outer facing half-circles, and $`z_{c1}`$ is the starting z point of the circle.\
+$$r(z)= d + \sqrt{R_O^2 - \bigl(z-z_{c1}\bigr)^2}$$\
+Where $`r(z)`$ is the radius along the z axis, $`d`$ is the distance of the circle centers or half circle bases from the cylinder center, $`R_O`$ is the radius of outer facing half-circles, and $`z_{c1}`$ is the starting z point of the circle.\
 The Inward arc is similar, but takes only the inward facing portion:\
-$$r(z)= d - \sqrt{R_2^2 - \bigl(z-z_{c2}\bigr)^2}$$\
-Where $`R_2`$ is the radius of inward facing half-circles, and $`z_{c2}`$ is the starting z point of the circle.
+$$r(z)= d - \sqrt{R_I^2 - \bigl(z-z_{c2}\bigr)^2}$$\
+Where $`R_I`$ is the radius of inward facing half-circles, and $`z_{c2}`$ is the starting z point of the circle.
 
 For calculating the volume, we don't need to know the exact shape, but just how many outer and inner circles there are. So, we can drop $`z_{c1}`$ and $`z_{c2}`$.
 
@@ -39,10 +39,10 @@ Now, we have two constraints:
 
 For 1, we can calculate the circumference of the inner circles and compare that from the distance d.\
 For the not closing off requirement:\
-$$d - \frac{\pi r}{2} > 0$$\
+$$d - \frac{\pi R_I}{2} > 0$$\
 And for the smallest radius being equal to the pump inlet:\
-$$d - \frac{\pi r}{2} > r_{pin}$$\
-Where $`r_{pin}`$ is the radius of the pump inlett.
+$$d - \frac{\pi R_I}{2} > r_{pin}$$\
+Where $`r_{pin}`$ is the radius of the pump inlet.
 
 
 
