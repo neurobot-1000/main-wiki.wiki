@@ -24,6 +24,8 @@ There are multiple ways to create a bellows, and one design is half circles with
 
 Outward arc:\
 $$(r-d)^2 + \Bigl(z - z_{c1}\Bigr)^2 = R_1^2$$
+This becomes:\
+$$r(z)= d + \sqrt{R_1^2 - \bigl(z-z_{c1}\bigr)^2}$$
 
 ## Series Elastic Actuators
 
